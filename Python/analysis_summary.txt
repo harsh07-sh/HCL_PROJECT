@@ -1,0 +1,46 @@
+summary_path = (
+    BASE_DIR / "Python" / "analysis_summary.txt"
+)
+
+with open(summary_path, "w", encoding="utf-8") as file:
+
+    file.write("EMPLOYEE ATTRITION ANALYSIS\n")
+
+    file.write(
+        f"Total Employees: {total_employees}\n"
+    )
+
+    file.write(
+        f"Employees Left: {employees_left}\n"
+    )
+
+    file.write(
+        f"Overall Attrition Rate: "
+        f"{attrition_rate:.2f}%\n"
+    )
+
+    file.write(
+        "\nDEPARTMENT ANALYSIS\n"
+    )
+
+    file.write(
+        department_analysis.to_string()
+    )
+
+    file.write(
+        "\n\nTENURE ANALYSIS\n"
+    )
+
+    file.write(
+        tenure_analysis.to_string()
+    )
+
+    file.write(
+        "\n\nSALARY ANALYSIS\n"
+    )
+
+    file.write(
+        salary_analysis.to_string()
+    )
+
+print("\nAnalysis summary saved successfully.")
